@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Events — Fairborn Forge</title>
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.gate { max-width: 26rem; margin: 10vh auto 3rem; padding: 0 16px; }
+.gate h1 { margin: .6rem 0 .2rem; }
+.gate p { color: var(--walnut-hi); margin: 0 0 1.2rem; }
+.gate label { display: block; margin: .8rem 0 .25rem; font-weight: 600; }
+.gate input { width: 100%; padding: .6rem .7rem; font: inherit; color: var(--soot); background: var(--chalk); border: 2px solid var(--wool-lo); }
+.gate input:focus { outline: 2px solid var(--madder); outline-offset: 2px; border-color: var(--madder); }
+.gate button { margin-top: 1.1rem; padding: .65rem 1.2rem; font: inherit; font-weight: 700; color: var(--ground); background: var(--madder); border: 2px solid var(--madder); cursor: pointer; }
+.gate button:hover, .gate button:focus-visible { background: var(--soot); border-color: var(--soot); }
+.gate .no { display: none; margin-top: .9rem; padding: .6rem .8rem; border: 2px solid var(--red-lead); color: var(--soot); }
+.gate .no.on { display: block; }
+.gate .mark { width: 56px; height: 56px; display: block; }
+</style>
+</head>
+<body>
+<main class="gate" id="gate">
+  <img class="mark" src="img/mark.svg" alt="">
+  <h1>Fairborn Forge</h1>
+  <p>A test copy, locked while it is built. Sign in with the test user and passcode.</p>
+  <form id="f" autocomplete="on">
+    <label for="u">User</label>
+    <input id="u" name="username" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+    <label for="p">Passcode</label>
+    <input id="p" name="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Unlock</button>
+    <p class="no" id="no" role="alert">That isn't it.</p>
+  </form>
+  <noscript><p>This page needs JavaScript to unlock.</p></noscript>
+</main>
+<script id="gate-data" type="application/json">{"iv":"thwdeAO5zfVDKt1A","ct":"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"}</script>
+<script>
+(function () {
+  var SALT = "fairborn-gate-v1|", ROUNDS = 310000, STORE = 'ff-gate-key';
+  var data = JSON.parse(document.getElementById('gate-data').textContent);
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  function bytes(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function b64(u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function derive(user, pass) {
+    return crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']).then(function (k) {
+      return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: enc.encode(SALT + user.trim().toLowerCase()), iterations: ROUNDS, hash: 'SHA-256' }, k, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
+    });
+  }
+  // document.open() replaces the document only once the stub has finished
+  // LOADING (not just parsing): written any earlier, Chrome appends the page
+  // under the form instead of replacing it — seen on the saved-key path, which
+  // runs before the stylesheet and the mark have arrived. So wait for load.
+  function ready() { return document.readyState === 'complete' ? Promise.resolve() : new Promise(function (r) { window.addEventListener('load', r, { once: true }); }); }
+  function open(key) {
+    return crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(data.iv) }, key, bytes(data.ct)).then(function (pt) {
+      var html = dec.decode(pt);
+      return ready().then(function () { document.open(); document.write(html); document.close(); });
+    });
+  }
+  function keep(key) { return crypto.subtle.exportKey('raw', key).then(function (raw) { try { sessionStorage.setItem(STORE, b64(new Uint8Array(raw))); } catch (e) {} }); }
+  var saved = null; try { saved = sessionStorage.getItem(STORE); } catch (e) {}
+  if (saved) {
+    crypto.subtle.importKey('raw', bytes(saved), { name: 'AES-GCM' }, true, ['decrypt']).then(open).catch(function () { try { sessionStorage.removeItem(STORE); } catch (e) {} });
+  }
+  document.getElementById('f').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var no = document.getElementById('no'); no.classList.remove('on');
+    var btn = ev.target.querySelector('button'); btn.disabled = true;
+    derive(document.getElementById('u').value, document.getElementById('p').value)
+      .then(function (key) { return keep(key).then(function () { return open(key); }); })
+      .catch(function () { no.classList.add('on'); btn.disabled = false; document.getElementById('p').value = ''; document.getElementById('p').focus(); });
+  });
+})();
+</script>
+</body>
+</html>

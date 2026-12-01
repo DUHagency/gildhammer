@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100"><!-- The market: a Viking trader's folding balance scale, the kind found in merchants' graves at Birka and Hedeby, hung from a beam over a plank table. Drawn here, 2026-12-01. -->
+<rect x="10" y="84" width="140" height="6" fill="#6e5034"/>
+<g fill="#2e2419"><rect x="18" y="90" width="6" height="8"/><rect x="136" y="90" width="6" height="8"/></g>
+<rect x="76" y="8" width="8" height="76" fill="#2e2419"/>
+<rect x="64" y="80" width="32" height="4" fill="#2e2419"/>
+<path d="M30 24 H130" stroke="#c08a2e" stroke-width="5" stroke-linecap="round"/>
+<path d="M80 14 L74 24 H86 Z" fill="#e8c84a" stroke="#2e2419" stroke-width="1.5"/>
+<g stroke="#9c968a" stroke-width="1.5"><path d="M32 26 L20 58 M32 26 L44 58"/><path d="M128 26 L116 58 M128 26 L140 58"/></g>
+<g fill="#c08a2e" stroke="#2e2419" stroke-width="1.5"><path d="M16 58 H48 Q46 68 32 68 Q18 68 16 58 Z"/><path d="M112 58 H144 Q142 68 128 68 Q114 68 112 58 Z"/></g>
+<g fill="#a33a28" stroke="#2e2419" stroke-width="1"><circle cx="27" cy="56" r="3"/><circle cx="34" cy="55" r="3"/><circle cx="31" cy="51" r="3"/></g>
+<rect x="120" y="50" width="16" height="8" fill="#e8c84a" stroke="#2e2419" stroke-width="1"/>
+</svg>

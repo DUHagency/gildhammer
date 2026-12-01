@@ -1,0 +1,173 @@
+{
+ "_comment": "The market: artists' inventory, curated. WE STORE NOTHING (owner, 2026-12-01: 'we need to curate inventory from artists (we store nothing)'). No stock, no money, no shipping, no copies of an artist's photos or files: a piece is a name, the price as read on the artist's own listing and the date it was read, and the link to that listing, where the buyer buys from the artist. Consent: consent.status is 'not asked' (found by research; allowed only while the site is locked, owner 2026-12-01), 'asked', 'yes' (with date and how) or 'no' (taken off). tools/market-check.mjs --public refuses anything but yes. tools/market-check.mjs validates this file and re-reads every listing link (--links). Shape: {\"id\":\"kebab\",\"name\":\"…\",\"town\":\"…\",\"state\":\"OH\",\"craft\":\"…\",\"about\":\"one or two lines, theirs or approved by them\",\"shop_url\":\"https://… their own shop\",\"consent\":{\"status\":\"not asked|asked|yes|no\",\"date\":\"YYYY-MM-DD\",\"how\":\"email|in person|form\"},\"pieces\":[{\"id\":\"kebab\",\"name\":\"…\",\"kind\":\"see kinds\",\"price\":12.5,\"currency\":\"USD\",\"listing_url\":\"https://…\",\"read\":\"YYYY-MM-DD\",\"status\":\"listed|gone\",\"checked\":\"YYYY-MM-DD\"}]}",
+ "generated": "2026-12-01",
+ "kinds": [
+  [
+   "print",
+   "3-D prints"
+  ],
+  [
+   "metal",
+   "Metal and smithing"
+  ],
+  [
+   "wood",
+   "Wood"
+  ],
+  [
+   "leather",
+   "Leather"
+  ],
+  [
+   "fibre",
+   "Fibre and cloth"
+  ],
+  [
+   "clay",
+   "Clay and glass"
+  ],
+  [
+   "paper",
+   "Prints and paper"
+  ],
+  [
+   "jewelry",
+   "Jewelry"
+  ],
+  [
+   "other",
+   "Other work"
+  ]
+ ],
+ "artists": [
+  {
+   "id": "baqette",
+   "name": "Baqette — Quinn McIlhargey-Nicholson",
+   "town": "Cincinnati",
+   "state": "OH",
+   "craft": "Leather bags and small goods",
+   "about": "Bags, pouches and crossbodies in bold colours, handmade in her Cincinnati studio (the shop's own words: \"Handmade in our Cincinnati Studio\").",
+   "shop_url": "https://baqette.com/",
+   "found": "Ohio Magazine, Made in Ohio gifts — leather goods",
+   "consent": {
+    "status": "not asked"
+   },
+   "pieces": [
+    {
+     "id": "rorange-rorange-lambswool-essential-pouch",
+     "name": "Rorange/ Rorange Lambswool Essential Pouch",
+     "kind": "leather",
+     "price": 54,
+     "currency": "USD",
+     "listing_url": "https://baqette.com/products/rorange-rorange-lambswool-essential-pouch",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "red-little-sister-bucket",
+     "name": "Red Little Sister Bucket",
+     "kind": "leather",
+     "price": 118,
+     "currency": "USD",
+     "listing_url": "https://baqette.com/products/red-little-sister-bucket",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "pinot-fig-lambswool-crossbody",
+     "name": "Pinot/Fig Lambswool Crossbody",
+     "kind": "leather",
+     "price": 108,
+     "currency": "USD",
+     "listing_url": "https://baqette.com/products/pinot-fig-lambswool-crossbody",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "sand-pebto-leather-big-slouchie",
+     "name": "Sand/Pebto Leather Big Slouchie",
+     "kind": "leather",
+     "price": 88,
+     "currency": "USD",
+     "listing_url": "https://baqette.com/products/sand-pebto-leather-big-slouchie",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "don-drumm",
+   "name": "Don Drumm",
+   "town": "Akron",
+   "state": "OH",
+   "craft": "Cast aluminium and pewter: sculpture, serveware, candle holders, jewelry",
+   "about": "Sold from Don Drumm Studios & Gallery, 437 Crouse Street, Akron. Only pieces the studio credits to Don Drumm himself are listed here; the gallery also sells other artists' work.",
+   "shop_url": "https://dondrummstudios.com/",
+   "found": "Ohio Magazine, Made in Ohio gifts — kitchenware",
+   "consent": {
+    "status": "not asked"
+   },
+   "pieces": [
+    {
+     "id": "retrospective-small-bird-sculpture-a",
+     "name": "Small Bird Sculpture A",
+     "kind": "metal",
+     "price": 48,
+     "currency": "USD",
+     "listing_url": "https://dondrummstudios.com/products/retrospective-small-bird-sculpture-a",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "retrospective-candle-holder-for-2-taper-candles",
+     "name": "Candle Holder for 2 taper candles",
+     "kind": "metal",
+     "price": 72,
+     "currency": "USD",
+     "listing_url": "https://dondrummstudios.com/products/retrospective-candle-holder-for-2-taper-candles",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "kitten-on-base",
+     "name": "Kitten on Base",
+     "kind": "metal",
+     "price": 138,
+     "currency": "USD",
+     "listing_url": "https://dondrummstudios.com/products/kitten-on-base",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "lines-bangle-bracelet",
+     "name": "Lines Bangle Bracelet",
+     "kind": "jewelry",
+     "price": 24,
+     "currency": "USD",
+     "listing_url": "https://dondrummstudios.com/products/lines-bangle-bracelet",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "don-drumm-small-assorted-ginkgo-dishes",
+     "name": "Small Assorted Ginkgo Dish",
+     "kind": "metal",
+     "price": 19,
+     "currency": "USD",
+     "listing_url": "https://dondrummstudios.com/products/don-drumm-small-assorted-ginkgo-dishes",
+     "read": "2026-12-01",
+     "status": "listed",
+     "checked": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}
